@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the Mountain Calls — an ASCII roguelike</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="title">WHEN THE MOUNTAIN CALLS</div>
+    <div class="title-right"><span id="panel-seed">Seed —</span> · <span id="panel-turn">Turn 0</span></div>
+  </header>
+  <main>
+    <section id="stage">
+      <pre id="map" aria-label="The mountain pass, drawn in ASCII"></pre>
+      <div id="overlay" class="hidden"></div>
+    </section>
+    <aside id="panel">
+      <div class="panel-block"><div class="panel-label">REGION</div><div id="panel-region">Region 1 / 9 — Trailhead</div></div>
+      <div class="panel-block"><div class="panel-label">QUEST</div><div id="panel-quest">—</div></div>
+      <div class="panel-block"><div class="panel-label">CLUE</div><div id="panel-clue">—</div></div>
+      <div class="panel-block"><div class="panel-label">GEAR</div><div id="panel-gear">—</div></div>
+      <div class="panel-block"><div class="panel-label">HEALTH</div><div id="panel-hp">HP 20/20</div></div>
+      <div class="panel-block log"><div class="panel-label">LOG</div><div id="panel-log"></div></div>
+    </aside>
+  </main>
+  <footer>
+    <div><strong>Move</strong> arrow keys, WASD or HJKL · <strong>Attack</strong> walk into it · <strong>Wait</strong> . or Space · <strong>R</strong> restart · <strong>N</strong> new mountain</div>
+    <div class="muted">An original ASCII roguelike by laowu199377 · Drawn in ASCII only — no external art · @ is you · &gt; is the way home</div>
+  </footer>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
